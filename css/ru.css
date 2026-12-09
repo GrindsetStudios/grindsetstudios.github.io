@@ -1,0 +1,87 @@
+@charset "UTF-8";
+
+body.ru-page {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+body.ru-page .menu-header .menu-list_item { margin-right: 24px; }
+.ru-section { min-height: auto; padding: 55px 0; }
+.ru-hero-title { font-size: 4rem !important; line-height: 1.18; font-variant: normal !important; }
+.ru-badges { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 20px; }
+.ru-badges img { height: 40px; width: auto; display: block; }
+.ru-badges--sm img { height: 36px; }
+
+.ru-feature-list { margin: 18px 0 0 20px; max-width: 440px; }
+.ru-feature-list li { font-size: 16px; line-height: 1.35; list-style-type: square; }
+.ru-feature-list li + li { margin-top: 6px; }
+
+.ru-card { background: rgba(0, 0, 0, 0.32); border-radius: 14px; padding: 28px 34px; }
+.ru-card--highlight { border: 1px solid rgba(255, 192, 0, 0.55); }
+.ru-card h3 { font-size: 22px; color: #F2CEAE; margin-bottom: 14px; }
+.ru-card p, .ru-card li, .ru-card dt, .ru-card dd { font-size: 16px; line-height: 1.5; }
+.ru-card p + p, .ru-card p + ul, .ru-card ul + p { margin-top: 12px; }
+.ru-card ul { margin-left: 22px; }
+.ru-card li { list-style-type: square; }
+.ru-card li + li { margin-top: 6px; }
+.ru-card strong, .ru-card a { font-size: inherit; }
+.ru-card a { color: #FFC000; text-decoration: underline; }
+
+.ru-product { max-width: 950px; margin: 0 auto; }
+.ru-product__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 24px; margin-bottom: 14px; }
+.ru-product__head h3 { margin-bottom: 0; font-size: 24px; color: #FFFFFF; }
+.ru-price { font-size: 32px; font-weight: bold; color: #FFC000; white-space: nowrap; }
+.ru-price__note { display: block; font-size: 13px; font-weight: normal; color: #F2CEAE; }
+.ru-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px; }
+.ru-links a { font-size: 15px; }
+
+.ru-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 950px; margin: 0 auto; }
+.ru-requisites { max-width: 950px; margin: 0 auto; }
+.ru-req-row { display: grid; grid-template-columns: 240px 1fr; gap: 8px 20px; padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.ru-req-row:last-child { border-bottom: none; }
+.ru-req-row dt { color: #F2CEAE; font-weight: bold; }
+
+body.ru-page .footer { padding: 110px 0 36px 0; }
+body.ru-page .footer__left-wrap { gap: 14px; justify-content: flex-start; max-width: 340px; }
+body.ru-page .footer .copyright,
+body.ru-page .footer__legal-links,
+body.ru-page .footer__legal-links a,
+body.ru-page .footer__requisites { position: static; font-size: 12px; line-height: 1.5; }
+body.ru-page .footer__legal-links { display: flex; flex-wrap: wrap; gap: 14px; }
+body.ru-page .footer__legal-links a { text-decoration: underline; }
+body.ru-page .footer__requisites { color: #D8D2DF; }
+body.ru-page .footer__contacts { margin-top: 40px; }
+body.ru-page .footer__contacts a { display: inline-block; font-size: 12px; }
+.ru-lang-link { font-size: 12px; color: #AAA3B3; text-decoration: underline; }
+.ru-lang-link:hover { color: #FFFFFF; }
+
+#privacy.ru-doc-card { padding: 40px 50px; max-width: 980px; margin: 0 auto; display: block; }
+.ru-doc-card .content__inner { margin: 0 !important; }
+.ru-doc-card h1 { font-size: 30px !important; line-height: 1.25 !important; margin-bottom: 16px !important; }
+.ru-doc-card h2 { margin: 24px 0 8px 0 !important; font-size: 20px !important; }
+.ru-doc-card p, .ru-doc-card li { font-size: 15px !important; line-height: 1.55 !important; }
+.ru-doc-card strong, .ru-doc-card a { font-size: inherit !important; }
+.ru-doc-card p + p, .ru-doc-card ul, .ru-doc-card ol { margin-top: 8px; }
+.ru-doc-card ul li { list-style-type: square !important; }
+.ru-doc-card ol { margin-left: 22px; }
+.ru-doc-card ol li { list-style-type: decimal !important; }
+
+@media screen and (max-width: 1080px) {
+  body.ru-page .menu-header .menu-list_item { margin-right: 16px; font-size: 15px; }
+}
+@media screen and (max-width: 900px) {
+  .ru-grid-2 { grid-template-columns: 1fr; }
+  .ru-hero-title { font-size: 2.5rem !important; }
+  #privacy.ru-doc-card { padding: 28px 24px !important; }
+}
+@media screen and (max-width: 580px) {
+  .ru-card { padding: 22px 18px; }
+  .ru-req-row { grid-template-columns: 1fr; gap: 2px; }
+  .ru-badges { justify-content: center; }
+  body.ru-page .footer__legal-links,
+  body.ru-page .footer__requisites,
+  body.ru-page .footer .copyright { text-align: center; justify-content: center; }
+  body.ru-page .footer__contacts { margin: 36px 0 24px 0; }
+  .ru-doc-card h1 { font-size: 24px !important; }
+}
