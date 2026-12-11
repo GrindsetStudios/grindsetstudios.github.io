@@ -71,4 +71,5 @@ async function getCountryCode() {
     }
 }
 
-CountryDefinition();
+// Country lookup sends the visitor's IP to ipapi.co. Run it only on pages that use data-country.
+if (document.querySelector('[data-country]')) CountryDefinition();
