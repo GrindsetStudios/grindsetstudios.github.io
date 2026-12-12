@@ -3,3 +3,51 @@
 body [data-country] {
     display: none;
 }
+
+/* Consent banner for website statistics (scripts/script.js).
+   Both buttons look the same on purpose: declining must be as easy as accepting. */
+.cookie-banner {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    z-index: 1000;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 8px 8px 8px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 14px;
+    background: #FFFFFF;
+    color: #1E1A24;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    font-size: 13px;
+    line-height: 1.45;
+}
+/* Without this rule, display: flex above overrides the hidden attribute. */
+.cookie-banner[hidden] { display: none; }
+/* reset.css sets font-size: 30px on every element (*), so banner children take the banner size explicitly. */
+.cookie-banner * { font-size: inherit; }
+.cookie-banner__text { margin: 0; }
+/* reset.css loads after this file and makes a:visited white, so these selectors are more specific. */
+.cookie-banner .cookie-banner__text a,
+.cookie-banner .cookie-banner__text a:visited { color: #1E1A24; text-decoration: underline; }
+.cookie-banner__buttons { display: flex; gap: 8px; }
+.cookie-banner__button {
+    min-width: 92px;
+    padding: 6px 12px;
+    border: 1px solid #1E1A24;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: #1E1A24;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.cookie-banner__button:hover { background: #1E1A24; color: #FFFFFF; }
+/* Small footer links: "Cookie settings" and, on game pages, "Privacy Policy". */
+.footer a.footer-legal-link,
+.footer a.footer-legal-link:visited { color: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; align-self: center; }

@@ -106,3 +106,13 @@ body {
 .yandex-games img {
     padding: 5px;
 }
+
+/* Links take a full row, so they always stay under the store badges. */
+.footer-legal-row { flex-basis: 100%; display: flex; justify-content: center; gap: 20px; }
+/* The store badges are at the bottom of game pages, so the banner goes to the top and does not cover them. */
+.cookie-banner { top: 12px; bottom: auto; }
+/* Footer links on game pages: dark on the white footer of find-100-cats, white on the purple footer of splash-blast. */
+.footer a.footer-legal-link,
+.footer a.footer-legal-link:visited { color: #1E1A24; }
+body.splash-blast .footer a.footer-legal-link,
+body.splash-blast .footer a.footer-legal-link:visited { color: #FFFFFF; }

@@ -75,3 +75,5 @@
 strong {
   font-size: 1em;
 }
+/* The banner link opens this block: the margin keeps it below the fixed header. */
+#cookies { scroll-margin-top: 100px; }

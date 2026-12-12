@@ -11,17 +11,6 @@
     <link rel="stylesheet" href="/css/font.css">
     <link rel="stylesheet" href="/css/project.css">
     <title>Find 100 Cats! Hidden Object</title>
-
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NWWYD4L9S0"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-NWWYD4L9S0');
-    </script>
 </head>
 
 <body>
@@ -34,7 +23,7 @@
     </section>
     <footer class="footer">
         <div class="container">
-            <div class="store" onclick="gtag('event', 'store', {'name': 'RuStore'})">
+            <div class="store" onclick="window.gtag && gtag('event', 'store', {'name': 'RuStore'})">
                 <a href="https://www.rustore.ru/catalog/app/com.GrindsetStudios.FindCats">
                     <picture>
                         <source srcset="/img/badges/rustore-badge.webp" type="image/webp">
@@ -42,13 +31,17 @@
                     </picture>
                 </a>
             </div>
-            <div class="store" data-country="ru" onclick="gtag('event', 'store', {'name': 'VKGames'})">
+            <div class="store" data-country="ru" onclick="window.gtag && gtag('event', 'store', {'name': 'VKGames'})">
                 <a href="https://vk.com/find100cats">
                     <picture>
                         <source srcset="/img/badges/vk-badge.webp" type="image/webp">
                         <img src="/img/badges/vk-badge.webp" alt="VKGames">
                     </picture>
                 </a>
+            </div>
+            <div class="footer-legal-row">
+                <a href="/privacy/" class="footer-legal-link">Privacy Policy</a>
+                <a href="#" class="footer-legal-link" data-cookie-settings>Cookie settings</a>
             </div>
         </div>
     </footer>

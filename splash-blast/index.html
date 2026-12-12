@@ -59,16 +59,6 @@
             background: linear-gradient(to top, rgba(40, 34, 102, 0.92) 0%, rgba(82, 76, 182, 0.55) 60%, transparent 100%);
         }
     </style>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NWWYD4L9S0"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-NWWYD4L9S0');
-    </script>
 </head>
 
 <body class="splash-blast">
@@ -82,7 +72,7 @@
     </section>
     <footer class="footer">
         <div class="container">
-            <div class="store" onclick="gtag('event', 'store', {'name': 'GooglePlay'})">
+            <div class="store" onclick="window.gtag && gtag('event', 'store', {'name': 'GooglePlay'})">
                 <a href="https://play.google.com/store/apps/details?id=com.block.splash">
                     <picture>
                         <source srcset="/img/badges/google-play-badge.webp" type="image/webp">
@@ -90,13 +80,17 @@
                     </picture>
                 </a>
             </div>
-            <div class="store" data-country="ru" onclick="gtag('event', 'store', {'name': 'VKGames'})">
+            <div class="store" data-country="ru" onclick="window.gtag && gtag('event', 'store', {'name': 'VKGames'})">
                 <a href="https://vk.ru/app54891237">
                     <picture>
                         <source srcset="/img/badges/vk-badge.webp" type="image/webp">
                         <img src="/img/badges/vk-badge.webp" alt="VK Games">
                     </picture>
                 </a>
+            </div>
+            <div class="footer-legal-row">
+                <a href="/privacy/" class="footer-legal-link">Privacy Policy</a>
+                <a href="#" class="footer-legal-link" data-cookie-settings>Cookie settings</a>
             </div>
         </div>
     </footer>
